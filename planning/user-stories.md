@@ -1,0 +1,11 @@
+# User Stories
+- As a student, I want to enroll in courses online So that I can learn at my own pace.
+- As a student, I want to register and log in so that I can securely access my account.
+- As a student, I want to browse the course catalog with search and filtering so that I can quickly find courses that interest me.
+- As a student, I want to view detailed course pages so that I can decide whether to enroll.
+- As a student, I want a personal dashboard showing my enrolled courses so that I can manage my learning easily.
+- As a student, I want to track my progress so that I know how close I am to completing a course.
+- As a student, I want to earn certificates after completing courses so that I can showcase my skills.
+- As a student, I want to use an interactive contact form so that I can reach out for support or ask questions.
+- As a student, I want the platform to be responsive so that I can learn on any device.
+-As an instructor, I want to showcase my courses so that students can view my qualifications.
