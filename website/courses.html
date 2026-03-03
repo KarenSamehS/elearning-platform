@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang = "en">
+	<head>
+		<meta charset = "UTF-8" >
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title> Synapse </title>
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/variables.css">
+		<link rel="stylesheet" href="css/layout.css">
+		<link rel="stylesheet" href="css/components.css">
+		<link rel="stylesheet" href="css/main.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+		
+	</head>
+
+	<body>
+		<header class="site-header">
+			<div class="header-container">
+			 <div class="brand">
+				<img src="images/logo.png" alt="Synapse Logo" class="logo-img">
+				<h1 class="logo">Synapse</h1>
+			 </div>
+				<nav class = "main-nav">
+				<div class="nav-left">
+					<select id="explore" onchange="location = this.value;">
+						<option selected disabled hidden>Explore</option>
+						<option value="index.html">Home</option>
+						<option value="courses.html">Courses</option>
+						<option value="about.html">About</option>
+						<option value="contact.html">Contact</option>
+					</select>
+					
+					
+					
+				</div>
+
+				<div class="nav-right">
+					<a href="login.html" class="btn btn-primary">Login</a>
+					<a href="register.html" class="btn btn-outline">Register</a>
+				</div>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="featured-courses">
+				<div class ="container">
+					<h2>Showcase Of Our Courses</h2>
+
+				
+						<div class="catalog-controls">
+
+							<input type="text" id="courseSearch" placeholder="Search courses...">
+
+							<select id="categoryFilter">
+								<option value="all">All Categories</option>
+								<option value="tech">Technology</option>
+								<option value="health">Health</option>
+								<option value="art">Art</option>
+								<option value="science">Science</option>
+							</select>
+
+							<select id="difficultyFilter">
+								<option value="all">All Levels</option>
+								<option value="beginner">Beginner</option>
+								<option value="intermediate">Intermediate</option>
+								<option value="advanced">Advanced</option>
+							</select>
+
+							<select id="priceFilter">
+								<option value="all">All Prices</option>
+								<option value="free">Free</option>
+								<option value="paid">Paid</option>
+							</select>
+
+						</div>
+						<div class="course-grid">
+						
+												<!-- 1 -->
+						<a href="course-detail.html?id=1" class="course-link">
+						<article class="course-card"
+						data-category="health"
+						data-difficulty="beginner"
+						data-price="free"
+						data-id="1">
+							<img src="images/courses/Course1.png" class="course-image" alt="Nutrition Essentials">
+							<h3>Nutrition Essentials</h3>
+							<p class="course-description">
+								Learn the foundations of healthy eating and balanced nutrition.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★☆</span>
+								<span class="price">Free</span>
+							</div>
+						</article>
+						</a>
+
+						<!-- 2 -->
+						<a href="course-detail.html?id=2" class="course-link">
+						<article class="course-card"
+						data-category="science"
+						data-difficulty="beginner"
+						data-price="paid"
+						data-id="2">
+							<img src="images/courses/Course2.png" class="course-image" alt="Intro to Chemistry">
+							<h3>Intro to Chemistry</h3>
+							<p class="course-description">
+								Understand atoms, molecules, and chemical reactions.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">$49</span>
+							</div>
+						</article>
+					</a>
+
+						<!-- 3 -->
+						 <a href="course-detail.html?id=3" class="course-link">
+						<article class="course-card"
+						data-category="health"
+						data-difficulty="beginner"
+						data-price="paid"
+						data-id="3">
+							<img src="images/courses/Course3.png" class="course-image" alt="Dental Health Basics">
+							<h3>Dental Health Basics</h3>
+							<p class="course-description">
+								Explore oral hygiene, prevention, and dental care techniques.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★☆</span>
+								<span class="price">$39</span>
+							</div>
+						</article>
+					</a>
+
+						<!-- 4 -->
+						<a href="course-detail.html?id=4" class="course-link">
+						<article class="course-card"
+						data-category="science"
+						data-difficulty="intermediate"
+						data-price="paid"
+						data-id="4">
+							<img src="images/courses/Course4.png" class="course-image" alt="Animal Welfare and Ethics">
+							<h3>Animal Welfare and Ethics</h3>
+							<p class="course-description">
+								Study ethical treatment and welfare standards for animals.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★☆</span>
+								<span class="price">$59</span>
+							</div>
+						</article>
+					</a>
+
+						<!-- 5 -->
+						 <a href="course-detail.html?id=5" class="course-link">
+						<article class="course-card"
+						data-category="art"
+						data-difficulty="beginner"
+						data-price="free"
+						data-id="5">
+							<img src="images/courses/Course5.png" class="course-image" alt="Makeup Basics">
+							<h3>Makeup Basics</h3>
+							<p class="course-description">
+								Learn essential makeup techniques for beginners.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★☆☆</span>
+								<span class="price">Free</span>
+							</div>
+						</article>
+					</a>
+
+						<!-- 6 -->
+						 <a href="course-detail.html?id=6" class="course-link">
+						<article class="course-card"
+						data-category="science"
+						data-difficulty="intermediate"
+						data-price="paid"
+						data-id="6">
+							<img src="images/courses/Course6.png" class="course-image" alt="Plant Cultivation Essentials">
+							<h3>Plant Cultivation Essentials</h3>
+							<p class="course-description">
+								Master plant growth techniques and cultivation strategies.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★☆</span>
+								<span class="price">$45</span>
+							</div>
+						</article>
+						</a>
+
+						<!-- 7 -->
+						  <a href="course-detail.html?id=7" class="course-link">
+						<article class="course-card"
+						data-category="art"
+						data-difficulty="intermediate"
+						data-price="paid"
+						data-id="7">
+							<img src="images/courses/Course7.png" class="course-image" alt="Fashion Design Fundamentals">
+							<h3>Fashion Design Fundamentals</h3>
+							<p class="course-description">
+								Discover the basics of fashion design and styling.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">$69</span>
+							</div>
+						</article>
+					</a>
+
+						<!-- 8 -->
+						  <a href="course-detail.html?id=8" class="course-link">
+						<article class="course-card"
+						data-category="art"
+						data-difficulty="beginner"
+						data-price="free"
+						data-id="8">
+							<img src="images/courses/Course8.png" class="course-image" alt="Cinema Acting Essentials">
+							<h3>Cinema Acting Essentials</h3>
+							<p class="course-description">
+								Build acting skills and confidence for film performance.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★☆</span>
+								<span class="price">Free</span>
+							</div>
+						</article>
+						  </a>
+
+						<!-- 9 -->
+						  <a href="course-detail.html?id=9" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="advanced"
+						data-price="paid"
+						data-id="9">
+							<img src="images/courses/Course9.png" class="course-image" alt="Communication Networks">
+							<h3>Communication Networks</h3>
+							<p class="course-description">
+								Learn advanced networking systems and protocols.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">$89</span>
+							</div>
+						</article>
+						  </a>
+
+						<!-- 10 -->
+						  <a href="course-detail.html?id=10" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="intermediate"
+						data-price="paid"
+						data-id="10">
+							<img src="images/courses/Course10.png" class="course-image" alt="Cloud Computing">
+							<h3>Cloud Computing</h3>
+							<p class="course-description">
+								Explore cloud platforms, deployment models, and services.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">$79</span>
+							</div>
+						</article>
+						  </a>
+
+						<!-- 11 -->
+						 <a href="course-detail.html?id=11" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="advanced"
+						data-price="paid"
+						data-id="11">
+							<img src="images/courses/Course11.png" class="course-image" alt="Machine Learning">
+							<h3>Machine Learning</h3>
+							<p class="course-description">
+								Understand algorithms, data models, and AI techniques.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">$99</span>
+							</div>
+						</article>
+						</a>
+
+						<!-- 12 -->
+						  <a href="course-detail.html?id=12" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="intermediate"
+						data-price="paid"
+						data-id="12">
+							<img src="images/courses/Course12.png" class="course-image" alt="Cybersecurity Fundamentals">
+							<h3>Cybersecurity Fundamentals</h3>
+							<p class="course-description">
+								Learn system protection, encryption, and risk prevention.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★☆</span>
+								<span class="price">$75</span>
+							</div>
+						</article>
+						</a>
+
+						<!-- 13 -->
+						  <a href="course-detail.html?id=13" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="beginner"
+						data-price="free"
+						data-id="13">
+							<img src="images/courses/Course13.png" class="course-image" alt="Programming Language Foundations">
+							<h3>Programming Language Foundations</h3>
+							<p class="course-description">
+								Start coding with programming fundamentals.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">Free</span>
+							</div>
+						</article>
+						  </a>
+
+						<!-- 14 -->
+						  <a href="course-detail.html?id=14" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="advanced"
+						data-price="paid"
+						data-id="14">
+							<img src="images/courses/Course14.png" class="course-image" alt="Microprocessor & Logic Systems">
+							<h3>Microprocessor & Logic Systems</h3>
+							<p class="course-description">
+								Study processor architecture and digital logic systems.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★☆</span>
+								<span class="price">$85</span>
+							</div>
+						</article>
+						</a>
+
+						<!-- 15 -->
+						  <a href="course-detail.html?id=15" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="beginner"
+						data-price="free"
+						data-id="15">
+							<img src="images/courses/Course15.png" class="course-image" alt="Web Foundations">
+							<h3>Web Foundations</h3>
+							<p class="course-description">
+								Learn HTML, CSS, and the basics of web development.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">Free</span>
+							</div>
+						</article>
+						  </a>
+
+						<!-- 16 -->
+						  <a href="course-detail.html?id=16" class="course-link">
+						<article class="course-card"
+						data-category="tech"
+						data-difficulty="advanced"
+						data-price="paid"
+						data-id="16">
+							<img src="images/courses/Course16.png" class="course-image" alt="Introduction to Artificial Intelligence">
+							<h3>Introduction to Artificial Intelligence</h3>
+							<p class="course-description">
+								Explore AI concepts, neural networks, and smart systems.
+							</p>
+							<div class="course-meta">
+								<span class="rating">★★★★★</span>
+								<span class="price">$110</span>
+							</div>
+						</article>
+						  </a>
+						
+						
+					</div>
+					<div class="pagination">
+							<button id="prevPage">Previous</button>
+							<span id="pageInfo"></span>
+							<button id="nextPage">Next</button>
+							<br><br>
+						</div>
+				</div>
+			</section>
+			
+
+		</main>
+
+	<footer class="site-footer">
+    <div class="container footer-top">
+
+        <!-- Left Side -->
+        <div class="footer-left">
+            <h3>Do You Need More Information?</h3>
+            <p>
+                Connect with us today. Our dedicated experts are here to provide you 
+                with exceptional support and prompt responses.
+            </p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="footer-right">
+            <p>hello@synapse.com</p>
+            <p>(+) 546 54 54</p>
+            <a href="contact.html" class="btn btn-primary">
+                Connect to Support
+            </a>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="container footer-bottom">
+
+        <h3>Synapse</h3>
+        <p>Follow us on social media</p>
+
+    </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

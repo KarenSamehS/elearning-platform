@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang = "en">
+	<head>
+		<meta charset = "UTF-8" >
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title> Synapse </title>
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/variables.css">
+		<link rel="stylesheet" href="css/layout.css">
+		<link rel="stylesheet" href="css/components.css">
+		<link rel="stylesheet" href="css/main.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+		
+	</head>
+
+	<body>
+		<header class="site-header">
+			<div class="header-container">
+			 <div class="brand">
+				<img src="images/logo.png" alt="Synapse Logo" class="logo-img">
+				<h1 class="logo">Synapse</h1>
+			 </div>
+				<nav class = "main-nav">
+				<div class="nav-left">
+					<select id="explore" onchange="location = this.value;">
+						<option selected disabled hidden>Explore</option>
+						<option value="index.html">Home</option>
+						<option value="courses.html">Courses</option>
+						<option value="about.html">About</option>
+						<option value="contact.html">Contact</option>
+					</select>
+					
+					
+					
+				</div>
+
+				<div class="nav-right">
+					<a href="login.html" class="btn btn-primary">Login</a>
+					<a href="register.html" class="btn btn-outline">Register</a>
+				</div>
+				</nav>
+			</div>
+		</header>
+		
+			<main class="container">
+
+        <!-- Contact Form -->
+        <section class="auth-section ">
+			<div class="auth-card">
+            <h2>Send Us a Message</h2>
+            <form id="contactForm" >
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Phone Number (optional)">
+                <select name="topic" required>
+                    <option value="" disabled selected>Select Topic</option>
+                    <option value="support">Support</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="partnership">Partnership</option>
+                </select>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-outline">Submit</button>
+
+            </form>
+				</div>
+        </section>
+
+        <!-- Office Location -->
+        <section class="dashboard-section">
+            <h2>Our Office</h2>
+            <iframe class="hero-image" style="width:100%; height:300px;" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086818293058!2d-122.41941568468122!3d37.7749292797597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808d7b6f2a3f%3A0x7e5f6d9a0bbf1c4a!2sSan+Francisco!5e0!3m2!1sen!2sus!4v1699429260839!5m2!1sen!2sus" 
+                allowfullscreen="" loading="lazy"></iframe>
+        </section>
+
+        <!-- Social Media Links -->
+        <section class="dashboard-section">
+            <h2>Connect with Us</h2>
+            <div class="quick-links">
+                <a href="#" class="btn btn-outline">Facebook</a>
+                <a href="#" class="btn btn-outline">Twitter</a>
+                <a href="#" class="btn btn-outline">LinkedIn</a>
+                <a href="#" class="btn btn-outline">Instagram</a>
+                <a href="mailto:hello@synapse.com" class="btn btn-outline">Email</a>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="dashboard-section">
+            <h2>Frequently Asked Questions</h2>
+            <details class="course-progress-card">
+                <summary>How can I enroll in a course?</summary>
+                <p>You can enroll by visiting the course page and clicking "Start Learning".</p>
+            </details>
+            <details class="course-progress-card">
+                <summary>What payment methods do you accept?</summary>
+                <p>We accept credit cards, PayPal, and other secure payment options.</p>
+            </details>
+            <details class="course-progress-card">
+                <summary>Can I get a refund if I’m not satisfied?</summary>
+                <p>Yes, we have a 14-day refund policy for most courses.</p>
+            </details>
+            <details class="course-progress-card">
+                <summary>Do you offer certificates?</summary>
+                <p>Yes, most of our courses provide a certificate upon completion.</p>
+            </details>
+        </section>
+
+    
+			
+
+
+
+
+   </main>
+	<footer class="site-footer">
+    <div class="container footer-top">
+
+        <!-- Left Side -->
+        <div class="footer-left">
+            <h3>Do You Need More Information?</h3>
+            <p>
+                Connect with us today. Our dedicated experts are here to provide you 
+                with exceptional support and prompt responses.
+            </p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="footer-right">
+            <p>hello@synapse.com</p>
+            <p>(+) 546 54 54</p>
+            <a href="contact.html" class="btn btn-primary">
+                Connect to Support
+            </a>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="container footer-bottom">
+
+        <h3>Synapse</h3>
+        <p>Follow us on social media</p>
+
+    </div>
+</footer>
+<script src="js/form-validation.js"></script>
+</body>
+</html>

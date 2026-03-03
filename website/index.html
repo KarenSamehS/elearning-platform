@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang = "en">
+	<head>
+		<meta charset = "UTF-8" >
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title> Synapse </title>
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/variables.css">
+		<link rel="stylesheet" href="css/layout.css">
+		<link rel="stylesheet" href="css/components.css">
+		<link rel="stylesheet" href="css/main.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+		
+	</head>
+
+	<body>
+		<header class="site-header">
+			<div class="header-container">
+			 <div class="brand">
+				<img src="images/logo.png" alt="Synapse Logo" class="logo-img">
+				<h1 class="logo">Synapse</h1>
+			 </div>
+				<nav class = "main-nav">
+				<div class="nav-left">
+					<select id="explore" onchange="location = this.value;">
+						<option selected disabled hidden>Explore</option>
+						<option value="index.html">Home</option>
+						<option value="courses.html">Courses</option>
+						<option value="about.html">About</option>
+						<option value="contact.html">Contact</option>
+					</select>
+					
+					<form id="searchForm" class="search-form">
+						<input type="text" id="search" name="q" placeholder="Search courses..." size="20" required>
+						<button type="submit" class="btn btn-outline">Search</button>
+					</form>
+					
+				</div>
+
+				<div class="nav-right">
+					<a href="login.html" class="btn btn-primary">Login</a>
+					<a href="register.html" class="btn btn-outline">Register</a>
+				</div>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+            <div class="container hero-content">
+               <div class="hero-text">
+									<h2>MAKE THE CONNECTION!</h2>
+									<p>Learn faster. Retain longer. Close the gap</p>
+									<a href  ="dashboard.html" class = "btn btn-secondary">Start Learning</a>
+									<a href  ="courses.html" class="btn btn-outline-secondary">Explore Courses</a>
+		           				
+					</div>
+
+					<div class="hero-image">
+                  <img src="images/backgrounds/h.png" alt="Student learning online">			  
+               </div>
+				</div>
+			
+			</section>
+				
+			<section class="featured-courses">
+				<div class ="container">
+					<h3>Showcase Of Featured Courses</h3>
+
+				
+
+						<div class="course-grid">
+						
+						<article class="course-card">
+							<h3 class="Nutrition Essentials">Nutrition Essentials</h3>
+							<img src="images/courses/Course1.png" alt="Course 1" class="course-image">
+						</article>
+						<article class="course-card">
+							<h3 class="Intro to Chemistry">Intro to Chemistry</h3>
+							<img src="images/courses/Course2.png" alt="Course 1" class="course-image">
+						</article>
+						<article class="course-card">
+							<h3 class="Dental Health Basics">Dental Health Basics</h3>
+							<img src="images/courses/Course3.png" alt="Course 1" class="course-image">
+						</article>
+						<article class="course-card">
+							<h3 class="Animal Welfare and Ethics ">Animal Welfare and Ethics</h3>
+							<img src="images/courses/Course4.png" alt="Course 1" class="course-image">
+						</article>
+						<article class="course-card">
+							<h3 class="Makeup Basics">Makeup Basics</h3>
+							<img src="images/courses/Course5.png" alt="Course 1" class="course-image">
+						</article>
+						<article class="course-card">
+							<h3 class="Plant Cultivation Essentials">Plant Cultivation Essentials</h3>
+							<img src="images/courses/Course6.png" alt="Course 1" class="course-image">
+						</article>
+						<article class="course-card">
+							<h3 class="Fashion Design Fundamentals">Fashion Design Fundamentals</h3>
+							<img src="images/courses/Course7.png" alt="Course 1" class="course-image">
+						</article>
+						<article class="course-card">
+							<h3 class="Cinema Acting Essentials">Cinema Acting Essentials</h3>
+							<img src="images/courses/Course8.png" alt="Course 1" class="course-image">
+						</article>
+
+					</div>
+				</div>
+			</section>
+			<section class="testimonials">
+    <div class="testimonial-container">
+
+        <button class="arrow left">&#10094;</button>
+
+        <div class="testimonial-content">
+            <img src="images/backgrounds/testimonial.jpg" class="testimonial-img" alt="Student">
+
+            <h3 class="testimonial-name">Jack Mayer</h3>
+
+            <p class="testimonial-text">
+                "The Courses Were Of Exceptional Quality And Cutting-Edge.
+                You Won't Find These Courses Just Anywhere."
+            </p>
+        </div>
+
+        <button class="arrow right">&#10095;</button>
+
+    </div>
+</section>
+
+		</main>
+
+		<footer class="site-footer">
+    <div class="container footer-top">
+
+        <!-- Left Side -->
+        <div class="footer-left">
+            <h3>Do You Need More Information?</h3>
+            <p>
+                Connect with us today. Our dedicated experts are here to provide you 
+                with exceptional support and prompt responses.
+            </p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="footer-right">
+            <p>hello@synapse.com</p>
+            <p>(+) 546 54 54</p>
+            <a href="contact.html" class="btn btn-primary">
+                Connect to Support
+            </a>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="container footer-bottom">
+
+        <h3>Synapse</h3>
+        <p>Follow us on social media</p>
+
+    </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

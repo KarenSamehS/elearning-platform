@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang = "en">
+	<head>
+		<meta charset = "UTF-8" >
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title> Synapse </title>
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/variables.css">
+		<link rel="stylesheet" href="css/layout.css">
+		<link rel="stylesheet" href="css/components.css">
+		<link rel="stylesheet" href="css/main.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+		
+	</head>
+
+	<body>
+		<header class="site-header">
+			<div class="header-container">
+			 <div class="brand">
+				<img src="images/logo.png" alt="Synapse Logo" class="logo-img">
+				<h1 class="logo">Synapse</h1>
+			 </div>
+				<nav class = "main-nav">
+				<div class="nav-left">
+					<select id="explore" onchange="location = this.value;">
+						<option selected disabled hidden>Explore</option>
+						<option value="index.html">Home</option>
+						<option value="courses.html">Courses</option>
+						<option value="about.html">About</option>
+						<option value="contact.html">Contact</option>
+					</select>
+					
+					
+					
+				</div>
+
+				<div class="nav-right">
+					<a href="login.html" class="btn btn-primary">Login</a>
+					<a href="register.html" class="btn btn-outline">Register</a>
+				</div>
+				</nav>
+			</div>
+		</header>
+		<main class="container">
+
+      
+        <section>
+            <h2>Our Mission & Values</h2>
+            <p>Our mission is to provide high-quality education to learners worldwide, helping them grow their skills and achieve their goals. We value integrity, innovation, and accessibility in everything we do.</p>
+        </section>
+
+        
+        <section>
+            <h2>Meet the Team</h2>
+            <div class="team">
+                <div class="team-member">
+                    <img src="images/instructors/john.png" alt="John ">
+                    <h3>Jane Doe</h3>
+                    <p>CEO & Founder</p>
+                </div>
+                <div class="team-member">
+                    <img src="images/instructors/emily.jpg " alt="Emily">
+                    <h3>John Smith</h3>
+                    <p>Lead Developer</p>
+                </div>
+                <div class="team-member">
+                    <img src="images/instructors/olivia.jpg" alt="olivia">
+                    <h3>Emily Lee</h3>
+                    <p>Product Manager</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3️⃣ Platform Statistics and Achievements -->
+        <section>
+            <h2>Our Achievements</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>10,000+</h3>
+                    <p>Active Learners</p>
+                </div>
+                <div class="stat-card">
+                    <h3>500+</h3>
+                    <p>Courses Available</p>
+                </div>
+                <div class="stat-card">
+                    <h3>95%</h3>
+                    <p>Student Satisfaction</p>
+                </div>
+                <div class="stat-card">
+                    <h3>50+</h3>
+                    <p>Awards & Recognitions</p>
+                </div>
+            </div>
+        </section>
+
+     
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <p>Email: hello@synapse.com</p>
+            <p>Phone: (+) 546 54 54</p>
+            <p>Address: 123 Learning Street, Knowledge City, USA</p><br><br>
+            <iframe class="map" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086818293058!2d-122.41941568468122!3d37.7749292797597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808d7b6f2a3f%3A0x7e5f6d9a0bbf1c4a!2sSan+Francisco!5e0!3m2!1sen!2sus!4v1699429260839!5m2!1sen!2sus" 
+                allowfullscreen="" loading="lazy"></iframe><br><br>
+        </section>
+
+    </main>
+
+		
+
+
+
+
+
+
+	<footer class="site-footer">
+    <div class="container footer-top">
+
+        <!-- Left Side -->
+        <div class="footer-left">
+            <h3>Do You Need More Information?</h3>
+            <p>
+                Connect with us today. Our dedicated experts are here to provide you 
+                with exceptional support and prompt responses.
+            </p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="footer-right">
+            <p>hello@synapse.com</p>
+            <p>(+) 546 54 54</p>
+            <a href="contact.html" class="btn btn-primary">
+                Connect to Support
+            </a>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="container footer-bottom">
+
+        <h3>Synapse</h3>
+        <p>Follow us on social media</p>
+
+    </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

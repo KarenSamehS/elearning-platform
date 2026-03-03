@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang = "en">
+	<head>
+		<meta charset = "UTF-8" >
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title> Synapse </title>
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/variables.css">
+		<link rel="stylesheet" href="css/layout.css">
+		<link rel="stylesheet" href="css/components.css">
+		<link rel="stylesheet" href="css/main.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+		
+	</head>
+
+	<body>
+		<header class="site-header">
+			<div class="header-container">
+			 <div class="brand">
+				<img src="images/logo.png" alt="Synapse Logo" class="logo-img">
+				<h1 class="logo">Synapse</h1>
+			 </div>
+				<nav class = "main-nav">
+				<div class="nav-left">
+					<select id="explore" onchange="location = this.value;">
+						<option selected disabled hidden>Explore</option>
+						<option value="index.html">Home</option>
+						<option value="courses.html">Courses</option>
+						<option value="about.html">About</option>
+						<option value="contact.html">Contact</option>
+					</select>
+					
+					
+					
+				</div>
+
+				<div class="nav-right">
+					<a href="login.html" class="btn btn-primary">Login</a>
+					<a href="register.html" class="btn btn-outline">Register</a>
+				</div>
+				</nav>
+			</div>
+		</header>
+		
+	<main class="instructor-page">
+    <div class="container instructor-layout">
+
+        <!-- LEFT SIDE -->
+        <div class="instructor-left">
+            <div id="instructor-profile"></div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="instructor-right">
+
+            <!-- Courses Taught -->
+            <section class="instructor-section">
+                <h2>Courses by This Instructor</h2>
+                <div id="instructor-courses" class="instructor-courses-grid"></div>
+            </section>
+
+            <!-- Qualifications -->
+            <section class="instructor-section">
+                <h2>Qualifications & Experience</h2>
+                <ul id="instructor-qualifications"></ul>
+            </section>
+
+            <!-- Ratings -->
+            <section class="instructor-section">
+                <h2>Student Feedback</h2>
+                <div id="instructor-reviews"></div>
+            </section>
+
+        </div>
+
+    </div>
+</main>
+	<footer class="site-footer">
+    <div class="container footer-top">
+
+        <!-- Left Side -->
+        <div class="footer-left">
+            <h3>Do You Need More Information?</h3>
+            <p>
+                Connect with us today. Our dedicated experts are here to provide you 
+                with exceptional support and prompt responses.
+            </p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="footer-right">
+            <p>hello@synapse.com</p>
+            <p>(+) 546 54 54</p>
+            <a href="contact.html" class="btn btn-primary">
+                Connect to Support
+            </a>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="container footer-bottom">
+
+        <h3>Synapse</h3>
+        <p>Follow us on social media</p>
+
+    </div>
+</footer>
+<script src="js/instructor.js"></script>
+</body>
+</html>
