@@ -1,0 +1,284 @@
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#searchForm {
+    display: flex;
+    align-items: center;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between; /* brand left, nav right */
+    align-items: center;           /* vertical alignment */
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* Brand: logo + text */
+.brand {
+    display: flex;
+    align-items: center;  /* vertical center */
+    gap: 10px;            /* space between logo image and text */
+}
+/* Nav */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* left + right groups */
+    gap: 15px;
+    width: 100%;
+    margin-left: 30px;
+}
+#explore,#search {
+    padding: 8px 12px;         /* match button height */
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+/* Remove default h1 margin */
+.logo {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color:#113C49
+}
+
+/* Logo image */
+.logo-img {
+    height: 40px;   /* adjust as needed */
+    width: auto;
+}
+
+
+/* Container holds brand + nav */
+.container {
+    width: 90%;
+    max-width: 1200px;   
+    margin: 0 auto; 
+                    
+}
+.container h3{
+    margin: 25px;
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+    
+
+}
+.hero-text h2 {
+  font-size: 60px;  /* bigger than default h1 */
+  font-weight: 700;
+  color:#3FBDF1
+
+  
+}
+.hero-text p {
+    margin-top: 25px;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    margin-top: 50px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0;    
+}
+/* COURSE GRID */
+.course-grid {
+    display: grid;
+     grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    justify-content: center;  
+    
+}
+
+.site-footer{
+    background: #3FBDF1;
+    color: white;
+    padding: 40px;
+    border-radius: 12px;   /* optional but looks nicer */
+}
+
+/* Top section */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* Left side */
+.footer-left {
+    flex: 1;
+}
+
+/* Right side */
+.footer-right {
+    flex: 1;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footer-right .btn {
+    align-self: flex-end;   /* keeps it right aligned */
+    width: auto;            /* prevents stretching */
+    padding: 10px 20px;     /* control size */
+}
+/* Bottom section */
+.footer-bottom {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.testimonials {
+    background: #CBEDFB;   /* light blue */
+    padding: 100px 0;
+    position: relative;
+     margin-left: 420px;
+    margin-right: 420px;
+
+}
+
+.testimonial-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.testimonial-content {
+    text-align: center;
+    max-width: 700px;
+}
+
+.testimonial-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 4px 4px 0px black; /* little offset shadow */
+}
+
+.testimonial-name {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.testimonial-text {
+    font-size: 24px;
+    color: #5f6f75;
+    line-height: 1.6;
+}
+
+/* Arrows */
+.arrow {
+    background: none;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.arrow.left {
+    left: 50px;
+}
+
+.arrow.right {
+    right: 50px;
+}
+
+.arrow:hover {
+    color: #3FBDF1;
+}
+.dashboard {
+    padding: 40px 0;
+}
+.dashboard h3{
+    text-align: left;
+
+margin-left: 0;
+  margin-right: auto;
+  font-size: 20px;
+  font-weight: 700;
+
+}
+
+.dashboard-section {
+    margin-top: 40px;
+}
+
+.dashboard-courses {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course-progress-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.progress-bar {
+    background: #eee;
+    height: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background: #6c63ff;
+    height: 100%;
+}
+.quick-links{
+    margin-bottom: 25px;
+}
+
+.team-member{
+     display: flex;
+    justify-content: space-between; /* brand left, nav right */
+    align-items: center;   
+
+}
+ .team-member img {
+        width: 200px;     
+        height: 200px;    
+        border-radius: 90%;
+        object-fit: cover;
+        margin-bottom: 0.5rem;
+    }
