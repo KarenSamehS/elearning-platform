@@ -1,0 +1,589 @@
+/* ==========================================================
+   VISUAL POLISH
+   Same layout, colours and pages; refined spacing, type,
+   shadows, hover states and contrast. Loaded before
+   responsive.css so the mobile rules still win.
+   ========================================================== */
+
+:root {
+    --teal: #113C49;
+    --blue: #3FBDF1;
+    --blue-soft: #EAF7FD;
+    --yellow: #F5BD33;
+    --yellow-dark: #E0A817;
+    --ink: #1F2933;
+    --muted: #5B6B73;
+    --line: #E3EAEE;
+    --card-shadow: 0 6px 20px rgba(17, 60, 73, 0.08);
+    --card-shadow-hover: 0 12px 28px rgba(17, 60, 73, 0.14);
+    --font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- 3. Typography ---------- */
+body {
+    font-family: var(--font-family);
+    color: var(--ink);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-family);
+    font-style: normal;
+    color: var(--teal);
+    line-height: 1.25;
+}
+
+main h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+
+.container h3 {
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* ---------- 1. Header ---------- */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--white);
+    box-shadow: 0 2px 12px rgba(17, 60, 73, 0.08);
+    padding: 12px 0;
+}
+
+.header-container {
+    width: 90%;
+}
+
+.main-nav {
+    margin-left: 40px;
+}
+
+.nav-left {
+    gap: 28px;
+}
+
+.nav-links {
+    gap: 24px;
+}
+
+.nav-links a {
+    font-weight: 500;
+    padding: 4px 0;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    color: var(--teal);
+    border-bottom-color: var(--blue);
+}
+
+#search {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 9px 16px;
+    min-width: 200px;
+}
+
+#search:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(63, 189, 241, 0.2);
+}
+
+#searchForm {
+    gap: 8px;
+}
+
+.nav-right {
+    display: flex;
+    gap: 12px;
+}
+
+/* ---------- 2. Buttons ---------- */
+.btn {
+    white-space: nowrap;
+    font-weight: 500;
+    padding: 10px 22px;
+    box-shadow: 2px 2px 0 var(--teal);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 3px 4px 0 var(--teal);
+}
+
+.btn:active {
+    transform: translateY(1px);
+    box-shadow: 1px 1px 0 var(--teal);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-outline,
+.btn-outline-secondary {
+    box-shadow: 2px 2px 0 var(--teal);
+}
+
+.btn-primary:hover {
+    background-color: var(--yellow-dark);
+    border-color: var(--yellow-dark);
+}
+
+/* Readable text on the yellow outline buttons (contrast fix) */
+.btn-outline {
+    color: var(--teal);
+    background: var(--white);
+}
+
+.btn-outline:hover {
+    background-color: var(--yellow);
+    color: var(--teal);
+}
+
+.btn-outline-secondary {
+    background: var(--white);
+    color: var(--teal);
+}
+
+.btn-outline-secondary:hover {
+    color: var(--teal);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    padding: 20px 0 0;
+}
+
+.hero-text h2 {
+    color: var(--blue);
+    letter-spacing: -0.5px;
+}
+
+.hero-text p {
+    color: var(--teal);
+    font-size: 24px;
+}
+
+.hero-text .btn {
+    margin-right: 10px;
+}
+
+/* ---------- 4. Course cards ---------- */
+.featured-courses {
+    padding: 60px 0 20px;
+}
+
+.featured-courses .container > h3,
+.catalog-section h2 {
+    margin-bottom: 10px;
+}
+
+.course-grid {
+    align-items: stretch;
+}
+
+.course-link {
+    display: block;
+    height: 100%;
+}
+
+.course-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover,
+.course-card:focus-visible,
+.course-link:focus-visible .course-card {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.course-card img,
+.course-image {
+    border-radius: 12px;
+    padding: 12px;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    border: 1px solid var(--line);
+}
+
+.container .course-card h3,
+.course-card h3 {
+    margin: 12px 0 4px;
+    font-size: 18px;
+    font-weight: 600;
+    font-style: normal;
+    text-align: left;
+    color: var(--teal);
+}
+
+.featured-courses .course-card {
+    cursor: pointer;
+}
+
+.course-description {
+    color: var(--muted);
+    flex: 1;
+}
+
+.course-meta {
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    align-items: center;
+}
+
+.course-meta .rating {
+    color: var(--yellow-dark);
+}
+
+.course-meta .price {
+    font-weight: 600;
+    color: var(--teal);
+}
+
+.catalog-controls input,
+.catalog-controls select {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 9px 16px;
+    background: var(--white);
+}
+
+.pagination button {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--teal);
+    font-weight: 500;
+}
+
+.pagination button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+/* ---------- 5. Testimonial ---------- */
+.testimonials {
+    margin: 40px auto 60px;
+    max-width: 760px;
+    border-radius: 24px;
+    padding: 56px 80px;
+    box-shadow: var(--card-shadow);
+}
+
+.testimonial-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonial-img {
+    box-shadow: 0 0 0 6px var(--white), 3px 3px 0 6px var(--teal);
+}
+
+.testimonial-name {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.testimonial-text {
+    font-size: 19px;
+    color: var(--muted);
+    font-style: italic;
+}
+
+.arrow {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--teal);
+    font-size: 20px;
+    box-shadow: var(--card-shadow);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.arrow.left {
+    left: -56px;
+}
+
+.arrow.right {
+    right: -56px;
+}
+
+.arrow:hover {
+    background: var(--blue);
+    color: var(--white);
+}
+
+/* ---------- 6. Footer ---------- */
+.site-footer {
+    margin-top: 60px;
+    padding: 48px 0 28px;
+    border-radius: 24px 24px 0 0;
+}
+
+.site-footer h3 {
+    color: var(--white);
+    margin: 0 0 12px;
+    text-align: left;
+    font-style: normal;
+    font-size: 26px;
+}
+
+.site-footer p {
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.footer-left p {
+    max-width: 520px;
+}
+
+.footer-right {
+    gap: 8px;
+}
+
+.footer-right .btn {
+    margin-top: 8px;
+}
+
+.site-footer hr {
+    width: 90%;
+    max-width: 1200px;
+    margin: 32px auto 0;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.footer-bottom {
+    margin-top: 20px;
+}
+
+.footer-bottom h3 {
+    font-size: 22px;
+    margin: 0;
+}
+
+/* ---------- 7. Course details ---------- */
+.course-detail-layout {
+    margin: 60px auto;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.course-detail-left {
+    position: sticky;
+    top: 100px;
+    background: var(--blue-soft);
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.course-detail-left img {
+    border-radius: 0;
+    mix-blend-mode: multiply;
+}
+
+.course-detail-right #course-info h2,
+.course-detail-right #course-info h1 {
+    font-size: 36px;
+}
+
+#course-info p {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.detail-block {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 18px 0;
+    box-shadow: var(--card-shadow);
+}
+
+.detail-block h2,
+.detail-block h3 {
+    font-size: 20px;
+    margin: 0 0 12px;
+    text-align: left;
+    font-style: normal;
+}
+
+#pricing p {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--teal);
+}
+
+#pricing strong {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+#curriculum-list li {
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+#curriculum-list li:last-child {
+    border-bottom: none;
+}
+
+.enroll-form input {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 11px 14px;
+}
+
+.reviews-section,
+.related-section {
+    margin: 40px 0;
+}
+
+#reviews-list p {
+    background: var(--blue-soft);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+}
+
+.related-card {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.related-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.instructor-name {
+    color: var(--teal);
+}
+
+/* ---------- 8. Dashboard ---------- */
+.dashboard-welcome h2 {
+    font-size: 32px;
+}
+
+.course-progress-card {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+    background: var(--white);
+}
+
+.course-progress-card h3 {
+    font-size: 18px;
+    font-style: normal;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    background: var(--blue-soft);
+}
+
+.progress-fill {
+    background: var(--blue);
+}
+
+.activity-list {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 24px;
+    box-shadow: var(--card-shadow);
+    max-width: 640px;
+}
+
+.activity-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.activity-list li:last-child {
+    border-bottom: none;
+}
+
+.dashboard-section .quick-links:has(.quick-card) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.quick-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+}
+
+.quick-card br {
+    display: none;
+}
+
+.quick-card p {
+    color: var(--muted);
+    flex: 1;
+}
+
+.dashboard-section .quick-links:not(:has(.quick-card)) {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* ---------- Auth and forms ---------- */
+.auth-section {
+    background: var(--blue-soft);
+}
+
+.auth-card {
+    box-shadow: var(--card-shadow-hover);
+}
+
+.auth-card input {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+/* ---------- Phone and tablet tweaks ---------- */
+@media (max-width: 1100px) {
+    .arrow.left { left: 8px; }
+    .arrow.right { right: 8px; }
+}
+
+@media (max-width: 768px) {
+    .main-nav { margin-left: 0; }
+    .nav-left { gap: 12px; }
+    #search { min-width: 0; }
+    .testimonials { padding: 40px 64px; margin: 30px 16px; }
+    .course-detail-layout { flex-direction: column; }
+    .course-detail-left { position: static; width: 100%; }
+    .footer-top { flex-direction: column; }
+    .footer-right { text-align: left; }
+    .footer-right .btn { align-self: flex-start; }
+}
