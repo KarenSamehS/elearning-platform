@@ -47,7 +47,8 @@ The project followed a Waterfall process, with a document for each phase:
 
 | Check | Tool | Result |
 |---|---|---|
-| Performance | Google Lighthouse | Desktop 90–100, mobile 79–99 across the four main pages ([report](testing/performance-testing.md)) |
+| Lighthouse on the live site (Dec 2026) | Google Lighthouse 12 | Home, courses, course details and dashboard: performance desktop 91–98, mobile 86–99; accessibility 93–96; best practices 93–96; SEO 100 |
+| Performance during the build | Google Lighthouse | Desktop 90–100, mobile 79–99 across the four main pages ([report](testing/performance-testing.md)) |
 | HTML and CSS validity | W3C validators | Reports for every page and CSS file ([HTML](testing/html-validation-reports/), [CSS](testing/css-validation-reports/)) |
 | Accessibility | WAVE, Lighthouse, keyboard testing | [Audit](testing/accessibility-audit.md) |
 | Browsers | Chrome, Firefox, Edge, Safari | [Results](testing/browser-compatibility.md) |
