@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
         1: {
             title: "Web Development Bootcamp",
             description: "Learn HTML, CSS, JavaScript from scratch.",
-            price: "$99",
+            price: "Free",
             instructorId: 1,
             instructor: "John Smith",
             instructorImage: "images/instructors/john.png",
@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", function () {
     5: {
         title: "Makeup Basics",
         description: "Learn essential makeup techniques and styles.",
-        price: "$70",
+        price: "Free",
         instructorId: 5,
         instructor: "Sophia Lee",
         instructorImage: "images/instructors/sophia.jpg",
@@ -121,7 +121,7 @@ document.addEventListener("DOMContentLoaded", function () {
     8: {
         title: "Cinema Acting Essentials",
         description: "Learn the basics of acting for film.",
-        price: "$130",
+        price: "Free",
         instructorId: 8,
         instructor: "James Brown",
         instructorImage: "images/instructors/james.jpg",
@@ -201,7 +201,7 @@ document.addEventListener("DOMContentLoaded", function () {
     13: {
         title: "Programming Language Foundations",
         description: "Explore the core concepts of programming languages.",
-        price: "$125",
+        price: "Free",
         instructorId: 12,
         instructor: "Olivia White",
         instructorImage: "images/instructors/olivia.jpg",
@@ -233,7 +233,7 @@ document.addEventListener("DOMContentLoaded", function () {
     15: {
         title: "Web Foundations",
         description: "Introduction to the basics of web technologies.",
-        price: "$100",
+        price: "Free",
         instructorId: 14,
         instructor: "Emily Davis",
         instructorImage: "images/instructors/emilyD.jpg",
