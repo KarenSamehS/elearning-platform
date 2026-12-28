@@ -587,3 +587,21 @@ main h2 {
     .footer-right { text-align: left; }
     .footer-right .btn { align-self: flex-start; }
 }
+
+/* Text for screen readers only (form labels that have a visible placeholder) */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.enroll-form .form-feedback {
+    margin-top: 12px;
+    font-weight: 600;
+}

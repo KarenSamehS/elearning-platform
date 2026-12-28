@@ -1,26 +1,41 @@
 # Browser Compatibility Testing
 
-## Browsers Tested
+## Features tested
 
-| Browser | Version | Result |
-|-------|-------|-------|
-| Chrome | Latest |  Fully functional |
-| Firefox | Latest |  Fully functional |
-| Edge | Latest |  Fully functional |
-| Safari | Latest |  Layout verified |
+- Navigation menu and header search
+- Course search, filters and pagination
+- Opening a course page from a course card
+- Testimonial slider
+- Login, register, contact and enroll forms (errors and success messages)
+- Layout at desktop and phone widths
 
-## Features Tested
+## Course testing (phase 5)
 
-- Navigation menu
-- Course filtering
-- Pagination
-- Course detail page navigation
-- Testimonials slider
-- Forms and buttons
+Recorded during the original course project. Browser versions were not noted.
 
-## Issues Found
-None critical.
+| Browser | Result |
+|---|---|
+| Chrome | Fully functional |
+| Firefox | Fully functional |
+| Edge | Fully functional |
+| Safari | Layout checked |
 
-## Fixes Applied
-- Ensured CSS Grid works across browsers
-- Tested flexbox layout compatibility
+## Re-check, 2026-12-29
+
+| Browser | Width | What was checked | Result |
+|---|---|---|---|
+| Chromium-based browser (Claude desktop app browser pane) | Desktop | All 9 pages load, Poppins font applied, home search opens a filtered course list, enroll form errors and confirmation, every form field labelled | Pass |
+| Same | 375 × 812 (phone view) | Course page and enroll form layout | Pass |
+
+Firefox and Safari were not re-tested after the Dec 2026 changes.
+
+## Issues found and fixed
+
+- A broken font variable (`--font-family` had nested quotes) was replaced with `'Poppins', sans-serif`.
+- Buttons used the browser's default font; `font-family: inherit` now applies to buttons as well as inputs.
+- The enroll form had no script, so submitting it reloaded the page; it now validates and shows a confirmation.
+
+## Compatibility notes
+
+- Uses only widely supported features: CSS Grid, Flexbox, custom properties, `URLSearchParams`, `checkValidity()`.
+- No vendor prefixes or polyfills are needed for current Chrome, Edge, Firefox and Safari.

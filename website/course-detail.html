@@ -74,12 +74,15 @@
 
                 <div class="detail-block">
 					<h3>Enroll in This Course</h3>
-					<form class="enroll-form">
-						<input type="text" placeholder="Your Name" required>
-						<input type="email" placeholder="Your Email" required>
+					<form class="enroll-form" id="enrollForm" novalidate>
+						<label for="enroll-name" class="visually-hidden">Your name</label>
+						<input type="text" id="enroll-name" name="name" autocomplete="name" placeholder="Your Name" required>
+						<label for="enroll-email" class="visually-hidden">Your email</label>
+						<input type="email" id="enroll-email" name="email" autocomplete="email" placeholder="Your Email" required>
 						<button type="submit" class="btn btn-primary">
 								Enroll Now
 						</button>
+						<p class="form-feedback" id="enrollFeedback" role="status" aria-live="polite"></p>
 					</form>
 				</div>
             </div>

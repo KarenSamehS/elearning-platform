@@ -320,4 +320,32 @@ document.addEventListener("DOMContentLoaded", function () {
         `).join("");
     }
 
+    // Enroll form: there is no back end, so show a confirmation instead of submitting
+    const enrollForm = document.getElementById("enrollForm");
+    const enrollFeedback = document.getElementById("enrollFeedback");
+
+    if (enrollForm && enrollFeedback) {
+        enrollForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const name = enrollForm.querySelector('input[name="name"]');
+            const email = enrollForm.querySelector('input[name="email"]');
+            const errors = [];
+
+            if (name.value.trim() === "") errors.push("Please enter your name.");
+            if (!email.checkValidity()) errors.push("Please enter a valid email address.");
+
+            if (errors.length > 0) {
+                enrollFeedback.style.color = "#C0392B";
+                enrollFeedback.textContent = errors.join(" ");
+                return;
+            }
+
+            enrollFeedback.style.color = "#113C49";
+            enrollFeedback.textContent =
+                `Thanks, ${name.value.trim()}! You're enrolled in ${course.title}. (Demo only: nothing is saved.)`;
+            enrollForm.reset();
+        });
+    }
+
 });

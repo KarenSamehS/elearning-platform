@@ -28,6 +28,6 @@ button {
     cursor: pointer;
 }
 
-input, select, textarea {
+button, input, select, textarea {
     font-family: inherit;
 }
