@@ -278,7 +278,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     document.getElementById("instructor-info").innerHTML = `
     <div class="instructor-card">
-        <img src="${course.instructorImage}" class="instructor-image">
+        <img src="${course.instructorImage}" class="instructor-image" alt="${course.instructor}">
         <div>
             <a href="instructor.html?id=${course.instructorId}" class="instructor-link">
                 <p class="instructor-name">${course.instructor}</p>
@@ -288,7 +288,7 @@ document.addEventListener("DOMContentLoaded", function () {
     `;
 
      document.getElementById("course-preview").innerHTML = `
-        <img src="${course.preview}" class="course-detail-image">
+        <img src="${course.preview}" class="course-detail-image" alt="${course.title} preview">
     `;
 
     document.getElementById("pricing").innerHTML = `

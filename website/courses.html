@@ -3,7 +3,8 @@
 	<head>
 		<meta charset = "UTF-8" >
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title>Synapse</title>
+		<title>Courses | Synapse</title>
+		<meta name="description" content="Browse Synapse courses: search by title and filter by category, level and price.">
 		<!-- CSS Files -->
 		<link rel="stylesheet" href="css/reset.css">
 		<link rel="stylesheet" href="css/variables.css">
@@ -53,7 +54,7 @@
 
 							<input type="text" id="courseSearch" placeholder="Search courses...">
 
-							<select id="categoryFilter">
+							<select id="categoryFilter" aria-label="Filter by category">
 								<option value="all">All Categories</option>
 								<option value="tech">Technology</option>
 								<option value="health">Health</option>
@@ -61,21 +62,21 @@
 								<option value="science">Science</option>
 							</select>
 
-							<select id="difficultyFilter">
+							<select id="difficultyFilter" aria-label="Filter by level">
 								<option value="all">All Levels</option>
 								<option value="beginner">Beginner</option>
 								<option value="intermediate">Intermediate</option>
 								<option value="advanced">Advanced</option>
 							</select>
 
-							<select id="priceFilter">
+							<select id="priceFilter" aria-label="Filter by price">
 								<option value="all">All Prices</option>
 								<option value="free">Free</option>
 								<option value="paid">Paid</option>
 							</select>
 
 						</div>
-						<div class="course-grid">
+						<div class="course-grid is-loading">
 						
 												<!-- 1 -->
 						<a href="course-detail.html?id=1" class="course-link">

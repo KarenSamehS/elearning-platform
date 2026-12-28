@@ -108,13 +108,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (currentPage > totalPages) currentPage = totalPages;
 
+        // Hide the card's link too, so hidden cards leave no empty links behind
+        const holder = card => card.closest("a") || card;
+
         // Hide all cards first
-        cards.forEach(card => card.style.display = "none");
+        cards.forEach(card => holder(card).style.display = "none");
 
         // Show only current page cards
         filteredCards
             .slice((currentPage - 1) * cardsPerPage, currentPage * cardsPerPage)
-            .forEach(card => card.style.display = "");
+            .forEach(card => holder(card).style.display = "");
+
+        const grid = document.querySelector(".course-grid");
+        if (grid) grid.classList.remove("is-loading");
 
         pageInfo.textContent = `Page ${currentPage} of ${totalPages}`;
 

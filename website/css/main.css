@@ -132,6 +132,10 @@
     border-radius: 5px;
     border: 1px solid #ccc;
 }
+/* Before JavaScript runs, show only the first page of courses (avoids layout shift) */
+.course-grid.is-loading > .course-link:nth-of-type(n+5) {
+    display: none;
+}
 .course-link {
     text-decoration: none;
     color: inherit;
