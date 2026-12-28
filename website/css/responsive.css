@@ -1,4 +1,19 @@
 /* Tablet */
+@media (max-width: 1100px) {
+    .header-container {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .main-nav {
+        margin-left: 0;
+    }
+
+    .nav-left {
+        flex-wrap: wrap;
+    }
+}
+
 @media (max-width: 992px) {
     .course-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -18,6 +33,11 @@
 }
 @media (max-width: 768px) {
 
+    .header-container {
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
     .main-nav {
         flex-direction: column;
         align-items: flex-start;
@@ -28,7 +48,15 @@
         width: 100%;
     }
 
+    .nav-links {
+        flex-wrap: wrap;
+    }
+
     .hero-title {
         font-size: 2rem;
+    }
+
+    .hero-text h2 {
+        font-size: 40px;
     }
 }

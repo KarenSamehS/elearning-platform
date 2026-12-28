@@ -3,7 +3,7 @@
 	<head>
 		<meta charset = "UTF-8" >
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title> Synapse </title>
+		<title>Synapse</title>
 		<!-- CSS Files -->
 		<link rel="stylesheet" href="css/reset.css">
 		<link rel="stylesheet" href="css/variables.css">
@@ -24,13 +24,12 @@
 			 </div>
 				<nav class = "main-nav">
 				<div class="nav-left">
-					<select id="explore" onchange="location = this.value;">
-						<option selected disabled hidden>Explore</option>
-						<option value="index.html">Home</option>
-						<option value="courses.html">Courses</option>
-						<option value="about.html">About</option>
-						<option value="contact.html">Contact</option>
-					</select>
+					<ul class="nav-links" aria-label="Main pages">
+						<li><a href="index.html" aria-current="page">Home</a></li>
+						<li><a href="courses.html">Courses</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="contact.html">Contact</a></li>
+					</ul>
 					
 					<form id="searchForm" class="search-form">
 						<input type="text" id="search" name="q" placeholder="Search courses..." size="20" required>
@@ -75,35 +74,35 @@
 						
 						<article class="course-card">
 							<h3 class="Nutrition Essentials">Nutrition Essentials</h3>
-							<img src="images/courses/Course1.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course1.png" loading="lazy" alt="Nutrition Essentials" class="course-image">
 						</article>
 						<article class="course-card">
 							<h3 class="Intro to Chemistry">Intro to Chemistry</h3>
-							<img src="images/courses/Course2.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course2.png" loading="lazy" alt="Intro to Chemistry" class="course-image">
 						</article>
 						<article class="course-card">
 							<h3 class="Dental Health Basics">Dental Health Basics</h3>
-							<img src="images/courses/Course3.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course3.png" loading="lazy" alt="Dental Health Basics" class="course-image">
 						</article>
 						<article class="course-card">
 							<h3 class="Animal Welfare and Ethics ">Animal Welfare and Ethics</h3>
-							<img src="images/courses/Course4.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course4.png" loading="lazy" alt="Animal Welfare and Ethics" class="course-image">
 						</article>
 						<article class="course-card">
 							<h3 class="Makeup Basics">Makeup Basics</h3>
-							<img src="images/courses/Course5.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course5.png" loading="lazy" alt="Makeup Basics" class="course-image">
 						</article>
 						<article class="course-card">
 							<h3 class="Plant Cultivation Essentials">Plant Cultivation Essentials</h3>
-							<img src="images/courses/Course6.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course6.png" loading="lazy" alt="Plant Cultivation Essentials" class="course-image">
 						</article>
 						<article class="course-card">
 							<h3 class="Fashion Design Fundamentals">Fashion Design Fundamentals</h3>
-							<img src="images/courses/Course7.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course7.png" loading="lazy" alt="Fashion Design Fundamentals" class="course-image">
 						</article>
 						<article class="course-card">
 							<h3 class="Cinema Acting Essentials">Cinema Acting Essentials</h3>
-							<img src="images/courses/Course8.png" alt="Course 1" class="course-image">
+							<img src="images/courses/Course8.png" loading="lazy" alt="Cinema Acting Essentials" class="course-image">
 						</article>
 
 					</div>
@@ -112,7 +111,7 @@
 			<section class="testimonials">
     <div class="testimonial-container">
 
-        <button class="arrow left">&#10094;</button>
+        <button class="arrow left" type="button" aria-label="Previous testimonial">&#10094;</button>
 
         <div class="testimonial-content">
             <img src="images/backgrounds/testimonial.jpg" class="testimonial-img" alt="Student">
@@ -125,7 +124,7 @@
             </p>
         </div>
 
-        <button class="arrow right">&#10095;</button>
+        <button class="arrow right" type="button" aria-label="Next testimonial">&#10095;</button>
 
     </div>
 </section>

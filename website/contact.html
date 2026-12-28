@@ -3,7 +3,7 @@
 	<head>
 		<meta charset = "UTF-8" >
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title> Synapse </title>
+		<title>Synapse</title>
 		<!-- CSS Files -->
 		<link rel="stylesheet" href="css/reset.css">
 		<link rel="stylesheet" href="css/variables.css">
@@ -24,13 +24,12 @@
 			 </div>
 				<nav class = "main-nav">
 				<div class="nav-left">
-					<select id="explore" onchange="location = this.value;">
-						<option selected disabled hidden>Explore</option>
-						<option value="index.html">Home</option>
-						<option value="courses.html">Courses</option>
-						<option value="about.html">About</option>
-						<option value="contact.html">Contact</option>
-					</select>
+					<ul class="nav-links" aria-label="Main pages">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="courses.html">Courses</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="contact.html" aria-current="page">Contact</a></li>
+					</ul>
 					
 					
 					
@@ -51,16 +50,16 @@
 			<div class="auth-card">
             <h2>Send Us a Message</h2>
             <form id="contactForm" >
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <input type="tel" name="phone" placeholder="Phone Number (optional)">
-                <select name="topic" required>
+                <input type="text" name="name" aria-label="Your name" placeholder="Your Name" required>
+                <input type="email" name="email" aria-label="Your email" placeholder="Your Email" required>
+                <input type="tel" name="phone" aria-label="Phone number (optional)" placeholder="Phone Number (optional)">
+                <select name="topic" aria-label="Topic" required>
                     <option value="" disabled selected>Select Topic</option>
                     <option value="support">Support</option>
                     <option value="feedback">Feedback</option>
                     <option value="partnership">Partnership</option>
                 </select>
-                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <textarea name="message" aria-label="Your message" placeholder="Your Message" rows="5" required></textarea>
                 <button type="submit" class="btn btn-outline">Submit</button>
 
             </form>

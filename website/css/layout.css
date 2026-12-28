@@ -37,7 +37,30 @@ body {
     width: 100%;
     margin-left: 30px;
 }
-#explore,#search {
+.nav-links {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.nav-links a {
+    white-space: nowrap;
+    color: #113C49;
+    font-weight: 600;
+    text-decoration: none;
+}
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    color: #3FBDF1;
+}
+.course-card:focus-visible,
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #3FBDF1;
+    outline-offset: 2px;
+}
+#search {
     padding: 8px 12px;         /* match button height */
     font-size: 14px;
     border-radius: 5px;

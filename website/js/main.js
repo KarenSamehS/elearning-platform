@@ -151,26 +151,49 @@ if (searchQuery) {
 }
     // Initialize
     filterCourses();
+
     // ===============================
     // COURSE CARD CLICK TO DETAIL
+    // ===============================
 
     cards.forEach(card => {
         const courseId = card.dataset.id; // must exist
         if (!courseId) return; // skip if no id
 
-        card.addEventListener("click", () => {
+        // Cards already wrapped in a link work with the keyboard as they are
+        if (card.closest("a")) return;
+
+        const openCourse = () => {
             window.location.href = `course-detail.html?id=${courseId}`;
+        };
+
+        // Make the card usable with the keyboard as well as the mouse
+        card.setAttribute("tabindex", "0");
+        card.setAttribute("role", "link");
+        card.addEventListener("click", openCourse);
+        card.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                openCourse();
+            }
         });
     });
-    // Initialize
-    filterCourses();
 });
-document.getElementById("searchForm").addEventListener("submit", function(e) {
-    e.preventDefault();
 
-    const query = document.getElementById("search").value.trim();
+// ===============================
+// HEADER SEARCH (only on pages that have the search form)
+// ===============================
 
-    if (query !== "") {
-        window.location.href = `courses.html?search=${encodeURIComponent(query)}`;
-    }
-});
+const searchForm = document.getElementById("searchForm");
+
+if (searchForm) {
+    searchForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const query = document.getElementById("search").value.trim();
+
+        if (query !== "") {
+            window.location.href = `courses.html?search=${encodeURIComponent(query)}`;
+        }
+    });
+}

@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     // Fake logged-in student
-    const studentName = "Sprints";
+    const studentName = "Student";
 
     document.getElementById("welcome-message").textContent =
         `Welcome back, ${studentName} 👋`;

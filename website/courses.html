@@ -3,7 +3,7 @@
 	<head>
 		<meta charset = "UTF-8" >
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title> Synapse </title>
+		<title>Synapse</title>
 		<!-- CSS Files -->
 		<link rel="stylesheet" href="css/reset.css">
 		<link rel="stylesheet" href="css/variables.css">
@@ -24,13 +24,12 @@
 			 </div>
 				<nav class = "main-nav">
 				<div class="nav-left">
-					<select id="explore" onchange="location = this.value;">
-						<option selected disabled hidden>Explore</option>
-						<option value="index.html">Home</option>
-						<option value="courses.html">Courses</option>
-						<option value="about.html">About</option>
-						<option value="contact.html">Contact</option>
-					</select>
+					<ul class="nav-links" aria-label="Main pages">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="courses.html" aria-current="page">Courses</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="contact.html">Contact</a></li>
+					</ul>
 					
 					
 					
@@ -85,7 +84,7 @@
 						data-difficulty="beginner"
 						data-price="free"
 						data-id="1">
-							<img src="images/courses/Course1.png" class="course-image" alt="Nutrition Essentials">
+							<img src="images/courses/Course1.png" loading="lazy" class="course-image" alt="Nutrition Essentials">
 							<h3>Nutrition Essentials</h3>
 							<p class="course-description">
 								Learn the foundations of healthy eating and balanced nutrition.
@@ -104,7 +103,7 @@
 						data-difficulty="beginner"
 						data-price="paid"
 						data-id="2">
-							<img src="images/courses/Course2.png" class="course-image" alt="Intro to Chemistry">
+							<img src="images/courses/Course2.png" loading="lazy" class="course-image" alt="Intro to Chemistry">
 							<h3>Intro to Chemistry</h3>
 							<p class="course-description">
 								Understand atoms, molecules, and chemical reactions.
@@ -123,7 +122,7 @@
 						data-difficulty="beginner"
 						data-price="paid"
 						data-id="3">
-							<img src="images/courses/Course3.png" class="course-image" alt="Dental Health Basics">
+							<img src="images/courses/Course3.png" loading="lazy" class="course-image" alt="Dental Health Basics">
 							<h3>Dental Health Basics</h3>
 							<p class="course-description">
 								Explore oral hygiene, prevention, and dental care techniques.
@@ -142,7 +141,7 @@
 						data-difficulty="intermediate"
 						data-price="paid"
 						data-id="4">
-							<img src="images/courses/Course4.png" class="course-image" alt="Animal Welfare and Ethics">
+							<img src="images/courses/Course4.png" loading="lazy" class="course-image" alt="Animal Welfare and Ethics">
 							<h3>Animal Welfare and Ethics</h3>
 							<p class="course-description">
 								Study ethical treatment and welfare standards for animals.
@@ -161,7 +160,7 @@
 						data-difficulty="beginner"
 						data-price="free"
 						data-id="5">
-							<img src="images/courses/Course5.png" class="course-image" alt="Makeup Basics">
+							<img src="images/courses/Course5.png" loading="lazy" class="course-image" alt="Makeup Basics">
 							<h3>Makeup Basics</h3>
 							<p class="course-description">
 								Learn essential makeup techniques for beginners.
@@ -180,7 +179,7 @@
 						data-difficulty="intermediate"
 						data-price="paid"
 						data-id="6">
-							<img src="images/courses/Course6.png" class="course-image" alt="Plant Cultivation Essentials">
+							<img src="images/courses/Course6.png" loading="lazy" class="course-image" alt="Plant Cultivation Essentials">
 							<h3>Plant Cultivation Essentials</h3>
 							<p class="course-description">
 								Master plant growth techniques and cultivation strategies.
@@ -199,7 +198,7 @@
 						data-difficulty="intermediate"
 						data-price="paid"
 						data-id="7">
-							<img src="images/courses/Course7.png" class="course-image" alt="Fashion Design Fundamentals">
+							<img src="images/courses/Course7.png" loading="lazy" class="course-image" alt="Fashion Design Fundamentals">
 							<h3>Fashion Design Fundamentals</h3>
 							<p class="course-description">
 								Discover the basics of fashion design and styling.
@@ -218,7 +217,7 @@
 						data-difficulty="beginner"
 						data-price="free"
 						data-id="8">
-							<img src="images/courses/Course8.png" class="course-image" alt="Cinema Acting Essentials">
+							<img src="images/courses/Course8.png" loading="lazy" class="course-image" alt="Cinema Acting Essentials">
 							<h3>Cinema Acting Essentials</h3>
 							<p class="course-description">
 								Build acting skills and confidence for film performance.
@@ -237,7 +236,7 @@
 						data-difficulty="advanced"
 						data-price="paid"
 						data-id="9">
-							<img src="images/courses/Course9.png" class="course-image" alt="Communication Networks">
+							<img src="images/courses/Course9.png" loading="lazy" class="course-image" alt="Communication Networks">
 							<h3>Communication Networks</h3>
 							<p class="course-description">
 								Learn advanced networking systems and protocols.
@@ -256,7 +255,7 @@
 						data-difficulty="intermediate"
 						data-price="paid"
 						data-id="10">
-							<img src="images/courses/Course10.png" class="course-image" alt="Cloud Computing">
+							<img src="images/courses/Course10.png" loading="lazy" class="course-image" alt="Cloud Computing">
 							<h3>Cloud Computing</h3>
 							<p class="course-description">
 								Explore cloud platforms, deployment models, and services.
@@ -275,7 +274,7 @@
 						data-difficulty="advanced"
 						data-price="paid"
 						data-id="11">
-							<img src="images/courses/Course11.png" class="course-image" alt="Machine Learning">
+							<img src="images/courses/Course11.png" loading="lazy" class="course-image" alt="Machine Learning">
 							<h3>Machine Learning</h3>
 							<p class="course-description">
 								Understand algorithms, data models, and AI techniques.
@@ -294,7 +293,7 @@
 						data-difficulty="intermediate"
 						data-price="paid"
 						data-id="12">
-							<img src="images/courses/Course12.png" class="course-image" alt="Cybersecurity Fundamentals">
+							<img src="images/courses/Course12.png" loading="lazy" class="course-image" alt="Cybersecurity Fundamentals">
 							<h3>Cybersecurity Fundamentals</h3>
 							<p class="course-description">
 								Learn system protection, encryption, and risk prevention.
@@ -313,7 +312,7 @@
 						data-difficulty="beginner"
 						data-price="free"
 						data-id="13">
-							<img src="images/courses/Course13.png" class="course-image" alt="Programming Language Foundations">
+							<img src="images/courses/Course13.png" loading="lazy" class="course-image" alt="Programming Language Foundations">
 							<h3>Programming Language Foundations</h3>
 							<p class="course-description">
 								Start coding with programming fundamentals.
@@ -332,7 +331,7 @@
 						data-difficulty="advanced"
 						data-price="paid"
 						data-id="14">
-							<img src="images/courses/Course14.png" class="course-image" alt="Microprocessor & Logic Systems">
+							<img src="images/courses/Course14.png" loading="lazy" class="course-image" alt="Microprocessor & Logic Systems">
 							<h3>Microprocessor & Logic Systems</h3>
 							<p class="course-description">
 								Study processor architecture and digital logic systems.
@@ -351,7 +350,7 @@
 						data-difficulty="beginner"
 						data-price="free"
 						data-id="15">
-							<img src="images/courses/Course15.png" class="course-image" alt="Web Foundations">
+							<img src="images/courses/Course15.png" loading="lazy" class="course-image" alt="Web Foundations">
 							<h3>Web Foundations</h3>
 							<p class="course-description">
 								Learn HTML, CSS, and the basics of web development.
@@ -370,7 +369,7 @@
 						data-difficulty="advanced"
 						data-price="paid"
 						data-id="16">
-							<img src="images/courses/Course16.png" class="course-image" alt="Introduction to Artificial Intelligence">
+							<img src="images/courses/Course16.png" loading="lazy" class="course-image" alt="Introduction to Artificial Intelligence">
 							<h3>Introduction to Artificial Intelligence</h3>
 							<p class="course-description">
 								Explore AI concepts, neural networks, and smart systems.
